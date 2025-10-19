@@ -1,0 +1,25 @@
+
+--- Bill ID: 1 ---
+Customer Name: Sakshi
+Items:
+- Laptop | Qty: 2 | Price: 10000 | Subtotal: 20000
+- Mouse | Qty: 5 | Price: 500 | Subtotal: 2500
+- Printer | Qty: 1 | Price: 15000 | Subtotal: 15000
+Total Amount: $37500
+----------------------
+
+--- Bill ID: 1 ---
+Customer Name: sayali
+Items:
+- mouse | Qty: 2 | Price: 10000 | Subtotal: 20000
+- monitor | Qty: 3 | Price: 50000 | Subtotal: 150000
+Total Amount: $170000
+----------------------
+
+--- Bill ID: 1 ---
+Customer Name: asd
+Items:
+- tyu | Qty: 4 | Price: 7890 | Subtotal: 31560
+- ert | Qty: 9 | Price: 1234 | Subtotal: 11106
+Total Amount: $42666
+----------------------
